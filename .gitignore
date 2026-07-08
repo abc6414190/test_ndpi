@@ -1,0 +1,6 @@
+# Build output
+ndpi_pcap_logger
+*.o
+
+# Generated CSV output
+*.csv
